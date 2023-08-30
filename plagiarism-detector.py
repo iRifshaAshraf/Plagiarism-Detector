@@ -2,6 +2,7 @@
 # coding: utf-8
 #!/usr/bin/env python
 # coding: utf-8
+import utils.session
 import hashlib #helps to identify to read a file
 import os
 #Takes in the file paths of the target document and the source documents, and returns the percentage of the target document that matches the source documents.
